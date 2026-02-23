@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+reportlab
+faker
+python-multipart
+qrcode
