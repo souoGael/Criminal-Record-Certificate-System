@@ -30,7 +30,8 @@ Response:
 
     PDF path
 
---------------- Examples enpoints for CURL or POSTMAN ---------------
+--------------- Enpoints ---------------
 
-POST: "http://generatedIP/certificate/request?national_id=123-45-6789"
-GET: "http://generatedIP/certificate/verify/PASTE_VERIFICATION_CODE_HERE"
+POST /certificate/request
+
+GET /certificate/verify/{code}
