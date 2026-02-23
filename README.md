@@ -2,9 +2,9 @@ I used FastAPI’s interactive Swagger UI for functional testing, curl for endpo
 
 --------------- INSTRUCTIONS ---------------
 
-pip install -r requirements.txt
-python -m app.init_db
-python -m data.seed
+pip install -r requirements.txt<br>
+python -m app.init_db<br>
+python -m data.seed<br>
 python -m uvicorn app.main:app --reload
 
 ATT: Use any DB extension to view the .db
